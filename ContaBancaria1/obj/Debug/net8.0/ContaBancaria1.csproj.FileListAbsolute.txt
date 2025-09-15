@@ -1,0 +1,14 @@
+C:\Users\jonat\Documents\programs02\csharp\ContaBancaria1\ContaBancaria1\bin\Debug\net8.0\ContaBancaria1.exe
+C:\Users\jonat\Documents\programs02\csharp\ContaBancaria1\ContaBancaria1\bin\Debug\net8.0\ContaBancaria1.deps.json
+C:\Users\jonat\Documents\programs02\csharp\ContaBancaria1\ContaBancaria1\bin\Debug\net8.0\ContaBancaria1.runtimeconfig.json
+C:\Users\jonat\Documents\programs02\csharp\ContaBancaria1\ContaBancaria1\bin\Debug\net8.0\ContaBancaria1.dll
+C:\Users\jonat\Documents\programs02\csharp\ContaBancaria1\ContaBancaria1\bin\Debug\net8.0\ContaBancaria1.pdb
+C:\Users\jonat\Documents\programs02\csharp\ContaBancaria1\ContaBancaria1\obj\Debug\net8.0\ContaBancaria1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jonat\Documents\programs02\csharp\ContaBancaria1\ContaBancaria1\obj\Debug\net8.0\ContaBancaria1.AssemblyInfoInputs.cache
+C:\Users\jonat\Documents\programs02\csharp\ContaBancaria1\ContaBancaria1\obj\Debug\net8.0\ContaBancaria1.AssemblyInfo.cs
+C:\Users\jonat\Documents\programs02\csharp\ContaBancaria1\ContaBancaria1\obj\Debug\net8.0\ContaBancaria1.csproj.CoreCompileInputs.cache
+C:\Users\jonat\Documents\programs02\csharp\ContaBancaria1\ContaBancaria1\obj\Debug\net8.0\ContaBancaria1.dll
+C:\Users\jonat\Documents\programs02\csharp\ContaBancaria1\ContaBancaria1\obj\Debug\net8.0\refint\ContaBancaria1.dll
+C:\Users\jonat\Documents\programs02\csharp\ContaBancaria1\ContaBancaria1\obj\Debug\net8.0\ContaBancaria1.pdb
+C:\Users\jonat\Documents\programs02\csharp\ContaBancaria1\ContaBancaria1\obj\Debug\net8.0\ContaBancaria1.genruntimeconfig.cache
+C:\Users\jonat\Documents\programs02\csharp\ContaBancaria1\ContaBancaria1\obj\Debug\net8.0\ref\ContaBancaria1.dll
